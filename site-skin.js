@@ -1,0 +1,2 @@
+// Site skin and display scale before the first paint (specs 071, 073), from the last PUBLISHED values kept by SiteAppearanceRoot.
+(function(){try{var d=document.documentElement;if(localStorage.getItem("hitbox_site_skin")==="graphite")d.setAttribute("data-skin","graphite");var v=JSON.parse(localStorage.getItem("hitbox_site_display")||"null");if(v&&typeof v==="object")for(var k in v)if(/^--(text|space)-scale-/.test(k)&&/^[0-9.]+$/.test(String(v[k])))d.style.setProperty(k,String(v[k]))}catch(e){}})();

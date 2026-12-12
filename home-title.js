@@ -1,0 +1,1 @@
+(function(){try{var d=document.documentElement,b=document.currentScript.src.slice(location.origin.length,-14);if(location.pathname===b+"/mw4/"){d.setAttribute("data-home-title","pending");setTimeout(function(){d.removeAttribute("data-home-title")},600)}}catch(e){}})();

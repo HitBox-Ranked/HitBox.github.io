@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_2" data-name="Calque 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 399.75 1080">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #888d91;
+      }
+
+      .cls-2 {
+        fill: #a6aaaf;
+      }
+
+      .cls-3 {
+        fill: #dbdbdb;
+      }
+
+      .cls-4 {
+        fill: #c6c9ce;
+      }
+    </style>
+  </defs>
+  <g id="Calque_1_-_copie" data-name="Calque 1 - copie">
+    <g id="_34-36" data-name="34-36">
+      <g>
+        <rect class="cls-1" width="399.75" height="1080"/>
+        <g>
+          <rect class="cls-3" x="40.06" y="39.74" width="319.63" height="1000.52"/>
+          <g>
+            <rect class="cls-4" x="77.58" y="73.58" width="244.59" height="932.84"/>
+            <polygon class="cls-2" points="322.17 1006.42 77.58 1006.42 77.58 565.49 322.17 414.06 322.17 1006.42"/>
+          </g>
+        </g>
+      </g>
+      <g>
+        <rect class="cls-1" width="399.75" height="1080"/>
+        <g>
+          <rect class="cls-3" x="40.06" y="39.74" width="319.63" height="1000.52"/>
+          <g>
+            <rect class="cls-4" x="77.58" y="73.58" width="244.59" height="932.84"/>
+            <polygon class="cls-2" points="322.17 1006.42 77.58 1006.42 77.58 565.49 322.17 414.06 322.17 1006.42"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

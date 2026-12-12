@@ -1,0 +1,7 @@
+# Permanent redirects for the static export served by o2switch (Apache). Spec 013 §3.10.
+# The Next server applies the same table through `redirects()` in next.config.ts
+# (source of truth: ROUTE_ALIASES in src/lib/legal.ts). Keep both in sync.
+# With `trailingSlash`, each target is a directory: keep the trailing slash.
+# Spec 051: /reglement and /bienvenue (and every former game address: /ranked, /tournois...) are redirected by the
+# rules GENERATED into the root .htaccess from src/lib/games-data.json (scripts/static-site.mjs), not here.
+RedirectMatch 301 ^/compte/?$ /profil/modifier/
