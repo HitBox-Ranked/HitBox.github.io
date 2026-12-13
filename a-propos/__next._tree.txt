@@ -1,9 +1,9 @@
 :HL["/HitBox.github.io/_next/static/chunks/14k8xcl1o5dch.css","style"]
-:HL["/HitBox.github.io/_next/static/chunks/1ehe1e802uyyx.css","style"]
+:HL["/HitBox.github.io/_next/static/chunks/1ycapb_ywdbtn.css","style"]
 :HL["/HitBox.github.io/_next/static/media/archivo_latin_wdth_normal-s.p.1h4hl0m83hjjz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/HitBox.github.io/_next/static/media/ibm_plex_mono_latin_400_normal-s.p.3xdfs0-p_zi4c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/HitBox.github.io/_next/static/media/ibm_plex_mono_latin_500_normal-s.p.11q3guvgd1r20.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/HitBox.github.io/_next/static/media/inter_latin_wght_normal-s.p.0gsaq8ukbf34m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"a-propos","h":64,"c":"$Q2"}]]
-0:{"b":"QGOt5lPkG4cZnjrQKINED","t":{"t":{"s":"","h":20,"c":"$Q1"}}}
+0:{"b":"hb0LzF3pIGUN5Mgf0SNz2","t":{"t":{"s":"","h":20,"c":"$Q1"}}}
