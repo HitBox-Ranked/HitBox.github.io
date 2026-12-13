@@ -1,5 +1,5 @@
 :HL["/HitBox.github.io/_next/static/chunks/14k8xcl1o5dch.css","style"]
-:HL["/HitBox.github.io/_next/static/chunks/17pj68_tlxvfa.css","style"]
+:HL["/HitBox.github.io/_next/static/chunks/3y89vy9y66swe.css","style"]
 :HL["/HitBox.github.io/_next/static/media/archivo_latin_wdth_normal-s.p.1h4hl0m83hjjz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/HitBox.github.io/_next/static/media/ibm_plex_mono_latin_400_normal-s.p.3xdfs0-p_zi4c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/HitBox.github.io/_next/static/media/ibm_plex_mono_latin_500_normal-s.p.11q3guvgd1r20.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,4 +7,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"username","t":"d","k":"Phantom-7","s":["modifier","sanctions"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"profil","h":64,"c":"$Q2"}]]
-0:{"b":"oGs26F2YMb4x9FidqoF8H","t":{"t":{"s":"","h":20,"c":"$Q1"}}}
+0:{"b":"1wW74bTRPsIBa451XFlJP","t":{"t":{"s":"","h":20,"c":"$Q1"}}}
